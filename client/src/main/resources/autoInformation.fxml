@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="471.0" prefWidth="683.0" style="-fx-background-color: #6a0618;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controller.AutoInformationController">
+    <children>
+        <AnchorPane layoutY="79.0" prefHeight="392.0" prefWidth="686.0" style="-fx-background-color: #fbcfb0;">
+            <children>
+                <Button fx:id="BackToMain" layoutX="14.0" layoutY="343.0" mnemonicParsing="false" onAction="#backToMain" prefHeight="34.0" prefWidth="74.0" style="-fx-background-color: #6a0618;" text="Назад" textFill="#fbcfb0">
+                    <font>
+                        <Font name="System Bold Italic" size="12.0" />
+                    </font>
+                </Button>
+            <TableView fx:id="autoTable" layoutX="38.0" layoutY="14.0" prefHeight="226.0" prefWidth="610.0">
+               <columns>
+                  <TableColumn fx:id="markaColumn" prefWidth="94.4000244140625" text="Марка" />
+                  <TableColumn fx:id="modelColumn" prefWidth="96.79994201660156" text="Модель" />
+                  <TableColumn fx:id="yearColumn" prefWidth="106.4000244140625" text="Год выпуска" />
+                  <TableColumn fx:id="colorColumn" prefWidth="69.5999755859375" text="Цвет" />
+                  <TableColumn fx:id="typeColumn" text="Тип Топлива" />
+                  <TableColumn fx:id="costColumn" text="Цена" />
+                  <TableColumn fx:id="statusColumn" text="Статус" />
+               </columns>
+            </TableView>
+            <Button fx:id="searchButton" layoutX="373.0" layoutY="287.0" mnemonicParsing="false" onAction="#searchauto" prefHeight="34.0" prefWidth="62.0" style="-fx-background-color: #6a0618;" text="Поиск" textFill="#fbcfb0">
+               <font>
+                  <Font name="System Bold Italic" size="12.0" />
+               </font>
+            </Button>
+            <TextField fx:id="model" layoutX="336.0" layoutY="245.0" prefHeight="37.0" prefWidth="136.0" promptText="Модель" style="-fx-background-radius: 20px;" />
+            <Button fx:id="sortButton" layoutX="40.0" layoutY="287.0" mnemonicParsing="false" onAction="#sortAuto" prefHeight="34.0" prefWidth="95.0" style="-fx-background-color: #6a0618;" text="Сортировка" textFill="#fbcfb0">
+               <font>
+                  <Font name="System Bold Italic" size="12.0" />
+               </font>
+            </Button>
+            <Button fx:id="FilterAutosByLetterRange" layoutX="449.0" layoutY="334.0" mnemonicParsing="false" onAction="#filterAutosByLetterRange" prefHeight="34.0" prefWidth="223.0" style="-fx-background-color: #6a0618;" text="Фильтрация(диапазонный поиск)" textFill="#fbcfb0">
+               <font>
+                  <Font name="System Bold Italic" size="12.0" />
+               </font>
+            </Button>
+            <Button fx:id="AutoCalone512" layoutX="150.0" layoutY="351.0" mnemonicParsing="false" onAction="#filterByMarka" prefHeight="34.0" prefWidth="215.0" style="-fx-background-color: #6a0618;" text="Фильтрация(автоподстановка)" textFill="#fbcfb0">
+               <font>
+                  <Font name="System Bold Italic" size="12.0" />
+               </font>
+            </Button>
+            <ComboBox id="languageList" fx:id="sortBox" layoutX="20.0" layoutY="248.0" prefHeight="32.0" prefWidth="136.0" promptText="Выберите" style="-fx-background-color: #6a0618; -fx-border-width: 3px; -fx-border-color: #FFFFFF; -fx-border-radius: 10px;" />
+            <ComboBox id="languageList" fx:id="toLetterCombo" layoutX="561.0" layoutY="288.0" prefHeight="26.0" prefWidth="110.0" promptText="До" style="-fx-background-color: #6a0618; -fx-border-width: 3px; -fx-border-color: #FFFFFF; -fx-border-radius: 10px;" />
+            <ComboBox id="languageList" fx:id="fromLetterCombo" layoutX="561.0" layoutY="248.0" prefHeight="32.0" prefWidth="110.0" promptText="От" style="-fx-background-color: #6a0618; -fx-border-width: 3px; -fx-border-color: #FFFFFF; -fx-border-radius: 10px;" />
+            <TextField fx:id="marka" layoutX="197.0" layoutY="302.0" prefHeight="38.0" prefWidth="122.0" promptText="Марка" style="-fx-background-radius: 20px;" />
+            </children>
+        </AnchorPane>
+        <Label layoutX="209.0" layoutY="24.0" text="AutoInformation" textFill="#fbcfb0">
+            <font>
+                <Font name="Britannic Bold" size="48.0" />
+            </font>
+        </Label>
+        <ImageView fitHeight="150.0" fitWidth="200.0" layoutX="14.0" layoutY="-51.0" pickOnBounds="true" preserveRatio="true">
+            <image>
+                <Image url="@CCAR.png" />
+            </image>
+        </ImageView>
+    </children>
+</AnchorPane>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: #6a0618;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controller.AddManagerController">
+    <children>
+        <AnchorPane layoutY="110.0" prefHeight="290.0" prefWidth="600.0" style="-fx-background-color: #fbcfb0;">
+            <children>
+                <Button fx:id="registrationButton" layoutX="474.0" layoutY="237.0" mnemonicParsing="false" onAction="#addManager" prefHeight="38.0" prefWidth="112.0" style="-fx-background-color: #6a0618;" text="Добавить" textFill="#fbcfb0">
+                    <font>
+                        <Font name="System Bold Italic" size="12.0" />
+                    </font>
+                </Button>
+                <Button fx:id="BackToMain" layoutX="20.0" layoutY="241.0" mnemonicParsing="false" onAction="#backToMain" prefHeight="34.0" prefWidth="74.0" style="-fx-background-color: #6a0618;" text="Назад" textFill="#fbcfb0">
+                    <font>
+                        <Font name="System Bold Italic" size="12.0" />
+                    </font>
+                </Button>
+            <TextField fx:id="lastName" layoutX="248.0" layoutY="81.0" prefHeight="37.0" prefWidth="225.0" promptText="Фамилия" style="-fx-background-radius: 20px;" />
+            <Label layoutX="152.0" layoutY="83.0" text="Фамилия">
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font>
+            </Label>
+            <Label layoutX="150.0" layoutY="29.0" text="Имя">
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font>
+            </Label>
+            <TextField fx:id="login" layoutX="248.0" layoutY="134.0" prefHeight="37.0" prefWidth="225.0" promptText="Логин" style="-fx-background-radius: 20px;" />
+            <Label layoutX="150.0" layoutY="139.0" text="Логин">
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font>
+            </Label>
+            <TextField fx:id="password" layoutX="248.0" layoutY="187.0" prefHeight="37.0" prefWidth="225.0" promptText="Пароль" style="-fx-background-radius: 20px;" />
+            <Label layoutX="150.0" layoutY="192.0" text="Пароль">
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font>
+            </Label>
+            <Button fx:id="ShowManager" layoutX="244.0" layoutY="237.0" mnemonicParsing="false" onAction="#showManager" prefHeight="38.0" prefWidth="112.0" style="-fx-background-color: #6a0618;" text="Просмотреть" textFill="#fbcfb0">
+               <font>
+                  <Font name="System Bold Italic" size="12.0" />
+               </font>
+            </Button>
+            </children>
+        </AnchorPane>
+        <Label layoutX="185.0" layoutY="36.0" text="Add Manager" textFill="#fbcfb0">
+            <font>
+                <Font name="Britannic Bold" size="48.0" />
+            </font>
+        </Label>
+        <ImageView fitHeight="150.0" fitWidth="200.0" layoutX="14.0" layoutY="-39.0" pickOnBounds="true" preserveRatio="true">
+            <image>
+                <Image url="@CCAR.png" />
+            </image>
+        </ImageView>
+      <TextField fx:id="firstName" layoutX="247.0" layoutY="137.0" prefHeight="37.0" prefWidth="225.0" promptText="Имя" style="-fx-background-radius: 20px;" />
+    </children>
+</AnchorPane>

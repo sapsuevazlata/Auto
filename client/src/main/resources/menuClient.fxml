@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: #6a0618;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controller.MenuClientController">
+    <children>
+        <AnchorPane layoutY="111.0" prefHeight="290.0" prefWidth="600.0" style="-fx-background-color: #fbcfb0;">
+            <children>
+                <Button fx:id="ShowAuto" layoutX="51.0" layoutY="34.0" mnemonicParsing="false" onAction="#showAuto" prefHeight="41.0" prefWidth="186.0" style="-fx-background-color: #6a0618;" text="        Каталог автомобилей" textFill="#fbcfb0">
+                    <font>
+                        <Font name="System Bold Italic" size="12.0" />
+                    </font></Button>
+            <Button fx:id="BackButton" layoutX="14.0" layoutY="241.0" mnemonicParsing="false" onAction="#backToMain" prefHeight="34.0" prefWidth="74.0" style="-fx-background-color: #6a0618;" text="Назад" textFill="#fbcfb0">
+               <font>
+                  <Font name="System Bold Italic" size="12.0" />
+               </font>
+            </Button>
+            <Button fx:id="BuyAuto" layoutX="336.0" layoutY="92.0" mnemonicParsing="false" onAction="#buyAuto" prefHeight="48.0" prefWidth="178.0" style="-fx-background-color: #6a0618;" text="Покупка автомобиля" textFill="#fbcfb0">
+               <font>
+                  <Font name="System Bold Italic" size="12.0" />
+               </font>
+            </Button>
+            <Button fx:id="SignUp" layoutX="51.0" layoutY="95.0" mnemonicParsing="false" onAction="#signUp" prefHeight="42.0" prefWidth="186.0" style="-fx-background-color: #6a0618;" text="Записаться на тест-драйв" textFill="#fbcfb0">
+               <font>
+                  <Font name="System Bold Italic" size="12.0" />
+               </font>
+            </Button>
+            <Button fx:id="Information" layoutX="336.0" layoutY="33.0" mnemonicParsing="false" onAction="#information" prefHeight="42.0" prefWidth="178.0" style="-fx-background-color: #6a0618;" text="О компании" textFill="#fbcfb0">
+               <font>
+                  <Font name="System Bold Italic" size="12.0" />
+               </font>
+            </Button>
+            <Button fx:id="ShowTestDrive" layoutX="197.0" layoutY="220.0" mnemonicParsing="false" onAction="#showTestDrive" prefHeight="42.0" prefWidth="186.0" style="-fx-background-color: #6a0618;" text="Мои заявки на тест-драйв" textFill="#fbcfb0">
+               <font>
+                  <Font name="System Bold Italic" size="12.0" />
+               </font>
+            </Button>
+            <Button fx:id="DeleteBuy" layoutX="197.0" layoutY="159.0" mnemonicParsing="false" onAction="#deleteBuy" prefHeight="48.0" prefWidth="178.0" style="-fx-background-color: #6a0618;" text="Отмена покупки" textFill="#fbcfb0">
+               <font>
+                  <Font name="System Bold Italic" size="12.0" />
+               </font>
+            </Button>
+            <ImageView fitHeight="21.0" fitWidth="26.0" layoutX="58.0" layoutY="44.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@car-solid.png" />
+               </image>
+            </ImageView>
+            <ImageView fitHeight="34.0" fitWidth="21.0" layoutX="344.0" layoutY="44.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@circle-info-solid.png" />
+               </image>
+            </ImageView>
+            </children>
+        </AnchorPane>
+        <Label layoutX="239.0" layoutY="36.0" text="Client" textFill="#fbcfb0">
+            <font>
+                <Font name="Britannic Bold" size="48.0" />
+            </font>
+        </Label>
+      <ImageView fitHeight="150.0" fitWidth="200.0" layoutX="14.0" layoutY="-39.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@CCAR.png" />
+         </image>
+      </ImageView>
+    </children>
+</AnchorPane>

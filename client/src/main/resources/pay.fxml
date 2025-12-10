@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="471.0" prefWidth="683.0" style="-fx-background-color: #6a0618;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controller.PayController">
+    <children>
+        <AnchorPane layoutY="79.0" prefHeight="392.0" prefWidth="686.0" style="-fx-background-color: #fbcfb0;">
+            <children>
+                <Button fx:id="BackToMain" layoutX="14.0" layoutY="343.0" mnemonicParsing="false" onAction="#backToMain" prefHeight="34.0" prefWidth="74.0" style="-fx-background-color: #6a0618;" text="Назад" textFill="#fbcfb0">
+                    <font>
+                        <Font name="System Bold Italic" size="12.0" />
+                    </font>
+                </Button>
+                <Button fx:id="CheckPay" layoutX="276.0" layoutY="334.0" mnemonicParsing="false" onAction="#checkPay" prefHeight="34.0" prefWidth="134.0" style="-fx-background-color: #6a0618;" text="Проверить оплату" textFill="#fbcfb0">
+                    <font>
+                        <Font name="System Bold Italic" size="12.0" />
+                    </font>
+                </Button>
+            <TextArea layoutX="200.0" layoutY="24.0" prefHeight="266.0" prefWidth="286.0" text="1. Скопируйте номер текущего договора &#10;для оплаты через ЕРИП.&#10;&#10;Номер договора&#10;19zN-A20P25&#10;&#10;2. В любом Мобильном и Интернет-банкинге &#10;выберитев ЕРИП: Банковские, финансовые &#10;услуги - Банки, НКФО - Златабанк - Пополнение&#10;счёта.&#10;&#10;3. Вставьте скопированный номер, введите&#10;сумму пополнения и осуществите платёж.&#10;&#10;4. Далее нажите кнопку &quot;Проверить оплату&quot;&#10;и система проверит оплату, в ваших записях &#10;на тест-драйв отобразиться оплата&#10;" />
+            <Text layoutX="520.0" layoutY="248.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Введите дату и модель машины, которую хотите оплатить " wrappingWidth="167.73162841796875" />
+            <TextField fx:id="idauto" layoutX="520.0" layoutY="332.0" prefHeight="37.0" prefWidth="136.0" promptText="Модель" style="-fx-background-radius: 20px;" />
+            <ComboBox id="yearList" fx:id="day" layoutX="520.0" layoutY="290.0" prefHeight="32.0" prefWidth="136.0" promptText="Дата" style="-fx-background-color: #6a0618; -fx-border-width: 3px; -fx-border-color: #FFFFFF; -fx-border-radius: 10px;" />
+            </children>
+        </AnchorPane>
+        <ImageView fitHeight="150.0" fitWidth="200.0" layoutX="14.0" layoutY="-51.0" pickOnBounds="true" preserveRatio="true">
+            <image>
+                <Image url="@CCAR.png" />
+            </image>
+        </ImageView>
+        <Label layoutX="252.0" layoutY="24.0" text="Payment" textFill="#fbcfb0">
+            <font>
+                <Font name="Britannic Bold" size="48.0" />
+            </font>
+        </Label>
+    </children>
+</AnchorPane>

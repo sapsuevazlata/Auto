@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="471.0" prefWidth="683.0" style="-fx-background-color: #6a0618;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controller.DeleteManagerController">
+    <children>
+        <AnchorPane layoutY="79.0" prefHeight="392.0" prefWidth="686.0" style="-fx-background-color: #fbcfb0;">
+            <children>
+                <Button fx:id="BackToMain" layoutX="14.0" layoutY="343.0" mnemonicParsing="false" onAction="#backToMain" prefHeight="34.0" prefWidth="74.0" style="-fx-background-color: #6a0618;" text="Назад" textFill="#fbcfb0">
+                    <font>
+                        <Font name="System Bold Italic" size="12.0" />
+                    </font>
+                </Button>
+            <Label layoutX="168.0" layoutY="277.0" text="Введите логин для удаления менеджера:">
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font>
+            </Label>
+            <TextField fx:id="idmanager" layoutX="283.0" layoutY="312.0" prefHeight="37.0" prefWidth="136.0" promptText="Логин" style="-fx-background-radius: 20px;" />
+            <Button fx:id="deleteButton" layoutX="580.0" layoutY="343.0" mnemonicParsing="false" onAction="#deleteManager" prefHeight="34.0" prefWidth="74.0" style="-fx-background-color: #6a0618;" text="Удалить" textFill="#fbcfb0">
+               <font>
+                  <Font name="System Bold Italic" size="12.0" />
+               </font>
+            </Button>
+            <TableView fx:id="managerTable" layoutX="159.0" layoutY="34.0" prefHeight="226.0" prefWidth="383.0">
+               <columns>
+                  <TableColumn fx:id="loginColumn" maxWidth="141.33333778381348" prefWidth="128.00001525878906" text="Логин" />
+                  <TableColumn fx:id="firstnameColumn" prefWidth="128.79998779296875" text="Имя" />
+                  <TableColumn fx:id="lastnameColumn" prefWidth="122.39996337890625" text="Фамилия" />
+               </columns>
+            </TableView>
+            </children>
+        </AnchorPane>
+        <Label layoutX="209.0" layoutY="24.0" text="Delete Manager" textFill="#fbcfb0">
+            <font>
+                <Font name="Britannic Bold" size="48.0" />
+            </font>
+        </Label>
+        <ImageView fitHeight="150.0" fitWidth="200.0" layoutX="14.0" layoutY="-51.0" pickOnBounds="true" preserveRatio="true">
+            <image>
+                <Image url="@CCAR.png" />
+            </image>
+        </ImageView>
+    </children>
+</AnchorPane>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: #6a0618;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controller.BonusQR">
+    <children>
+        <AnchorPane layoutY="110.0" prefHeight="290.0" prefWidth="600.0" style="-fx-background-color: #fbcfb0;">
+            <children>
+                <Label layoutX="65.0" layoutY="38.0" prefHeight="27.0" prefWidth="498.0" text="Покажите этот QR-код в салоне и вам выдадут подарок">
+                    <font>
+                        <Font name="System Bold" size="18.0" />
+                    </font>
+                </Label>
+            <ImageView fitHeight="150.0" fitWidth="200.0" layoutX="228.0" layoutY="85.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@qr_podarok.png" />
+               </image>
+            </ImageView>
+            </children>
+        </AnchorPane>
+        <Label layoutX="234.0" layoutY="36.0" prefHeight="48.0" prefWidth="130.0" text="Подарок!" textFill="#fbcfb0">
+            <font>
+                <Font name="Calibri Bold" size="30.0" />
+            </font>
+        </Label>
+        <ImageView fitHeight="150.0" fitWidth="200.0" layoutX="14.0" layoutY="-39.0" pickOnBounds="true" preserveRatio="true">
+            <image>
+                <Image url="@CCAR.png" />
+            </image>
+        </ImageView>
+    </children>
+</AnchorPane>
